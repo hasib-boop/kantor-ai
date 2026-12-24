@@ -1,0 +1,80 @@
+{
+  "ceo": {
+    "ringkasan": "Prioritas minggu ini sudah disusun untuk semua divisi."
+  },
+  "keuangan": {
+    "ringkasan": "Catatan kas kemarin cocok dengan data kasir."
+  },
+  "hr": {
+    "ringkasan": "Jadwal shift pekan depan sudah disusun.",
+    "menunggu": [
+      "Setujui jadwal shift pekan depan"
+    ]
+  },
+  "marketing": {
+    "ringkasan": "Konten seduh manual untuk pekan depan siap ditinjau."
+  },
+  "sales": {
+    "ringkasan": "Dua kafe contoh meminta sampel biji kopi.",
+    "menunggu": [
+      "Kirim sampel ke dua kafe contoh?"
+    ],
+    "angka": [
+      {
+        "label": "Permintaan sampel",
+        "nilai": "2 kafe"
+      }
+    ]
+  },
+  "cs": {
+    "ringkasan": "Semua chat pelanggan hari ini sudah dibalas.",
+    "angka": [
+      {
+        "label": "Chat dibalas",
+        "nilai": "34 chat"
+      }
+    ]
+  },
+  "greenbean": {
+    "ringkasan": "Stok green bean arabika menipis.",
+    "menunggu": [
+      "Pilih pemasok green bean"
+    ],
+    "mendesak": [
+      "Pesan ulang green bean paling lambat besok"
+    ]
+  },
+  "roaster": {
+    "ringkasan": "Tiga batch disangrai dan lolos cupping.",
+    "angka": [
+      {
+        "label": "Batch sangrai",
+        "nilai": "3 batch"
+      }
+    ]
+  },
+  "barista": {
+    "ringkasan": "Kalibrasi espresso pagi selesai dan rasanya konsisten."
+  },
+  "web": {
+    "ringkasan": "Toko online normal dan katalog sudah diperbarui."
+  },
+  "wifi": {
+    "ringkasan": "Jaringan kantor dan kedai stabil sepanjang hari."
+  },
+  "kasir": {
+    "ringkasan": "Printer struk kasir kedua sering macet.",
+    "menunggu": [
+      "Setujui ganti printer struk"
+    ],
+    "mendesak": [
+      "Printer struk kasir kedua perlu dicek"
+    ],
+    "angka": [
+      {
+        "label": "Tiket IT",
+        "nilai": "2 tiket"
+      }
+    ]
+  }
+}
